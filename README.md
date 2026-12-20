@@ -6,7 +6,7 @@ Play the Chrome dino game by flicking your wrist. An ESP32 reads a motion sensor
 - **Flick down** → duck (down arrow)
 - **Press BOOT** on the ESP32 → switch to steering mode (tilt left/right holds the arrow keys), for other games
 
-<!-- add your TikTok demo GIF or link here -->
+🎥 **Demo:** [watch it on TikTok](https://www.tiktok.com/@inkedbhav/video/7713439562588097823)
 
 ## Parts
 
